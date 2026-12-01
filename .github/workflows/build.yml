@@ -1,4 +1,4 @@
-# build
+# go
 name: Build GD Optimizer
 
 on:
