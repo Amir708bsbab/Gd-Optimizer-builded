@@ -1,6 +1,6 @@
 # GD-Optimizer
 
-GD-Optimizer is an Android-focused rendering optimization mod for Geometry Dash 2.2081, built with Geode.
+GD-Optimizer is an Android-focused rendering optimization mod for Geometry Dash 2.2091, built with Geode.
 
 ## Current features (v1.1.0)
 
