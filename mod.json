@@ -5,9 +5,9 @@
   },
   "id": "compgk.gdoptimizer",
   "name": "GD Optimizer",
-  "version": "v1.1.0",
-  "developer": "CompGk",
-  "description": "Rendering optimizations for Geometry Dash with particle suppression and an FPS/frame-time monitor.",
+  "version": "1.2.0",
+  "developer": "CompGK",
+  "description": "Rendering optimizations for Geometry Dash with particle suppression and an FPS/frame-time monitor. vibecoded hahahahahaahahah",
   "settings": {
     "show-fps": {
       "type": "bool",
@@ -18,13 +18,13 @@
     "potato-mode": {
       "type": "bool",
       "name": "Potato Mode",
-      "description": "Skip drawing all particle systems. This hides particle visuals; particle simulation may still use CPU.",
+      "description": "Skip drawing all particle systems. This hides particle visuals; particle simulation may still use Cpu BUT VIBE CODEDD HAHAHAHA.",
       "default": false
     },
     "reduce-particles": {
       "type": "bool",
       "name": "Reduce Particles",
-      "description": "Skip drawing particle systems with 12 or more active particles. Less aggressive than Potato Mode.",
+      "description": "Skip drawing particle systems with 12 or more active particles. Less aggressive than Potato MODE But vibe coded.",
       "default": false
     }
   }
